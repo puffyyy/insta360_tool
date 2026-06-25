@@ -1,0 +1,34 @@
+/.vscode/
+
+# Catkin workspace outputs
+/catkin_ws/build/
+/catkin_ws/devel/
+/catkin_ws/.catkin_tools/
+/catkin_ws/.catkin_workspace
+
+# Package-local generated files
+/catkin_ws/src/insta360_ros_driver/build/
+/catkin_ws/src/insta360_ros_driver/devel/
+/catkin_ws/src/insta360_ros_driver/.catkin_tools/
+/catkin_ws/src/insta360_ros_driver/logs/
+/catkin_ws/src/insta360_ros_driver/src/*.egg-info/
+__pycache__/
+*.py[cod]
+
+# Insta360 SDK artifacts. Keep these local unless you explicitly want to vendor them.
+/catkin_ws/src/insta360_ros_driver/lib/*.deb
+/catkin_ws/src/insta360_ros_driver/lib/*.so
+/catkin_ws/src/insta360_ros_driver/include/camera/
+/catkin_ws/src/insta360_ros_driver/include/stream/
+bag/*
+image_capture/*
+lib/*
+include/*
+!lib/.gitkeep
+!include/.gitkeep
+.vscode
+*.pyc
+
+!bag/raw/.gitkeep
+!bag/compressed/.gitkeep
+!bag/undistorted/.gitkeep

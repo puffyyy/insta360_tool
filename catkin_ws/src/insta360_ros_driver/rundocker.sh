@@ -1,0 +1,1 @@
+sudo docker run -it --rm   --name insta_ros   --network host   --privileged   --gpus all   --env DISPLAY=$DISPLAY   --env QT_X11_NO_MITSHM=1   --env NVIDIA_DRIVER_CAPABILITIES=all   --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw"   -v /dev/bus/usb:/dev/bus/usb insta_ros:v4 bash -ic "roslaunch insta360_ros_driver bringup.launch"
